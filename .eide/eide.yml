@@ -1,0 +1,56 @@
+version: "4.1"
+name: A
+type: C51
+deviceName: null
+packDir: null
+srcDirs: []
+virtualFolder:
+  name: <virtual_root>
+  files:
+    - path: hardware.c
+    - path: hardware.h
+    - path: main.c
+    - path: iic.c
+    - path: iic.h
+  folders:
+    - name: Source Group 1
+      files:
+        - path: STARTUP.A51
+      folders: []
+dependenceList: []
+outDir: build
+miscInfo:
+  uid: a8125b92588c5b9ab656344f13dac159
+targets:
+  Target 1:
+    cppPreprocessAttrs:
+      defineList: []
+      incList:
+        - ../../../../../../Keil_v5/C51/INC/Atmel
+      libList: []
+    excludeList: []
+    settings: {}
+    toolchain: Keil_C51
+    toolchainConfigMap:
+      Keil_C51:
+        options:
+          version: 2
+          afterBuildTasks: []
+          asm-compiler: {}
+          beforeBuildTasks: []
+          c/cpp-compiler:
+            optimization-level: level-8
+            optimization-type: SPEED
+          global:
+            ram-mode: SMALL
+            rom-mode: LARGE
+          linker:
+            misc-controls: ""
+            output-format: elf
+            remove-unused: true
+    uploadConfigMap:
+      Custom:
+        bin: ""
+        commandLine: ""
+        eraseChipCommand: ""
+    uploader: Custom
